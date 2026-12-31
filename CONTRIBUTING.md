@@ -38,6 +38,12 @@ Acceptance covers future contributions. To cover a pull request that was already
 open when you accepted, explicitly select and confirm it in the signing portal.
 Previously merged contributions require separate explicit confirmation.
 
+Speed results for the
+[TypeWhisper benchmark](https://github.com/TypeWhisper/typewhisper-benchmark/tree/main/bench/community)
+do not require signing if the pull request adds only one new result file and the
+result check accepts it. You publish the measurements under CC BY 4.0. Changes to
+code or other files still require the agreement.
+
 Bug reports, questions, and discussions do not require signing. Forks of external
 projects follow their upstream contribution rules, rather than this CLA.
 
